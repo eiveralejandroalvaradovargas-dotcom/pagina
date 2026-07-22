@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRM Corporate</title>
+    <link rel="stylesheet" href="Estilo.css">
+</head>
+
+<body>
+
+    <!-- Encabezado de la página -->
+    <header>
+        <div class="contenedor-logotipo">
+            <div class="contenedor-titulo">
+                <h1>CRM Corporation</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenedor del Formulario -->
+    <main class="contenedor">
+        <Section class="carta">
+        <div class="Encabezado">
+            <h2>Registro de Clientes</h2>
+        </div>
+
+        <form>
+            <fieldset>
+                <legend>Información General del Cliente</legend>
+                    <div class="form">
+                    <!-- Nombre -->
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo:</label>
+                        <input type="text" id="nombre" placeholder="Ej. Jonas Escalona">
+                    </div>
+
+                    <!-- Cédula -->
+                    <div class="form-group">
+                        <label for="cedula">Cédula de Identidad:</label>
+                        <input type="text" id="cedula" placeholder="Ej. 32725486 (8 dígitos)">
+                    </div>
+
+                    <!-- Correo Electrónico -->
+                    <div class="form-group">
+                        <label for="correo">Correo Electrónico:</label>
+                        <input type="email" id="correo" placeholder="cliente@correo.com">
+                    </div>
+
+                    <!-- Contraseña  -->
+                    <div class="form-group">
+                        <label for="clave">Contraseña:</label>
+                        <input type="password" id="clave" placeholder="Ingrese su contraseña">
+                    </div>
+
+                    <!-- Número Telefónico -->
+                    <div class="form-group">
+                        <label for="telefono">Número Telefónico:</label>
+                        <input type="text" id="telefono" placeholder="Ej. 04145657963 (11 dígitos)">
+                    </div>
+
+                    <!-- Tipo de Cliente -->
+                    <div class="form-group">
+                        <label>Tipo de Cliente:</label>
+                        <div class="grupo-radios">
+                            <label class="opcion-radios">
+                                <input type="radio" name="tipo_cliente" value="natural" checked> Natural
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="tipo_cliente" value="juridico"> Jurídico
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Industrias -->
+                    <div class="grupo-campo">
+                        <label for="sector">Sector / Industria:</label>
+                        <select id="sector">
+                            <option value="" disabled selected> Seleccionar Sector </option>  
+                            <option value="servicios">Servicios</option>
+                            <option value="tecnologia">Tecnología</option>
+                            <option value="salud">Salud</option>
+                            <option value="comercio">Comercio</option>
+                          
+                            
+                        </select>
+                    </div>
+
+                    <!-- Dirección Habitación / Fiscal -->
+                    <div class="form-group ancho-completo">
+                        <label for="direccion">Dirección Habitación / Fiscal:</label>
+                        <input type="text" id="direccion" placeholder="Ingrese la dirección detallada...">
+                    </div>
+
+                <!-- Botón Submit -->
+                <button type="submit" class="guardar">Registrar Cliente</button>
+            </div>
+            </fieldset>
+        </form>
+
+        <div class="enlace-inferior">
+            <p>¿Ya tienes una cuenta registrada? <a href="Inicio de Secion.html">Inicia sesión aquí</a></p>
+        </div>
+        <div class="enlaces">
+        <p><a href="#">¿Olvidaste tu contraseña?</a></p>
+        </div>
+        </Section>
+    </main>
+    
+
+</body>
+
+</html>
